@@ -8,8 +8,8 @@
   const cost = n => n < 3 ? 440 : n < 5 ? 605 : 770;
   let people = 4;
 
-  const here = location.pathname.split('/').pop().replace('.html', '');
-  all('.strip a').forEach(a => { if (a.getAttribute('href').replace('.html', '') === here) a.setAttribute('aria-current', 'page'); });
+  const here = location.pathname.includes('/complete/') ? 'complete' : location.pathname.split('/').pop().replace('.html', '');
+  all('.strip a').forEach(a => { if (a.pathname.includes('/' + here)) a.setAttribute('aria-current', 'page'); });
   all('.menu a').forEach(a => a.addEventListener('click', () => { a.closest('details').open = false; }));
 
   // Sample week: the fridge in Bold and Balanced, a printed list in Classic
@@ -111,6 +111,8 @@
   });
   $('again').onclick = () => { $('done').hidden = true; form.hidden = aside.hidden = false; $('name').focus(); };
 
+  const asked = new URLSearchParams(location.search).get('kind');
+  if ($('k-' + asked)) $('k-' + asked).checked = true;
   swap();
   setPeople(4);
 }
