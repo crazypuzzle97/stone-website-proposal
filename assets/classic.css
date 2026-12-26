@@ -61,3 +61,37 @@ body.classic{--display:"Libre Caslon Display","Libre Caslon Text",Caslon,Georgia
 }
 @media(max-width:1060px){.rail>nav{display:none}.rail{justify-content:space-between;border-color:var(--line)}.rail .menu nav{left:0;right:auto}}
 @media(max-height:780px) and (min-width:901px){.mast{padding-block:12px 4px}.mast .brand{font-size:36px}.mast>p{margin-top:2px}.rail{margin-bottom:12px}.first img{max-height:62vh}.leaders div{padding:9px 0}}
+/* detail pages and extra photographs */
+.classic section.pics{--pgap:clamp(10px,1.4vw,22px);padding:0 max(var(--edge),calc((100vw - 1120px)/2)) var(--gap)!important}
+.classic .more{padding-top:0!important}.classic .pcards{text-align:center;max-width:1120px;margin-inline:auto}
+.classic section>.postit{margin-inline:auto max(0px,calc((100vw - 1120px)/2 - var(--edge)))}
+.classic.inner .ihero{max-width:calc(1120px + 2*var(--edge));margin-inline:auto;padding-inline:var(--edge)!important;padding-bottom:clamp(40px,5vw,72px);gap:0 clamp(36px,6vw,90px)}
+.classic.inner .itxt{padding:0}.classic.inner .ihero h1{font-size:clamp(42px,min(4.9vw,9.6vh),74px)}
+.classic.inner .ipic{min-height:min(52vh,500px)}.classic.inner .ipic img{padding:12px;border:1px solid var(--gold)}
+.classic.inner .ifacts{margin-top:clamp(36px,4vw,60px);text-align:center;border-block:1px solid var(--gold)}
+.classic.inner .ifacts div{padding:22px 16px}.classic.inner .ifacts div+div{border-left:1px solid var(--line)}.classic.inner .ifacts dt{color:var(--gold)}.classic.inner .ifacts dd{font:400 clamp(19px,1.5vw,22px)/1.3 var(--display)}
+.classic.inner .blk{max-width:calc(1120px + 2*var(--edge));margin-inline:auto;padding:0 var(--edge) var(--gap)!important;text-align:center}
+.classic.inner .blk h2{max-width:none!important}
+.classic.inner .cards{--cgap:44px clamp(32px,5vw,72px)}
+.classic.inner .cards h3{font:400 clamp(23px,1.9vw,28px)/1.2 var(--display)}
+.classic.inner .cards article>p:not(.when):not(.wine){color:var(--soft)}
+.classic.inner .cards .when{color:var(--gold)}
+.classic.inner .nums article{border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-7px;padding:36px 22px}
+.classic.inner .courses article{border-top:1px solid var(--gold);padding-top:24px}
+.classic.inner .ticks li{font:400 clamp(21px,1.7vw,25px)/1.3 var(--display)}
+.classic.inner .faqs{text-align:left}
+.classic.inner .quote blockquote p{font-size:clamp(40px,6vw,88px)}
+.classic.inner .request h1{text-align:center;font-size:clamp(38px,4vw,56px);margin-bottom:28px}
+.classic.inner main>.request{margin-bottom:var(--gap)}
+body.classic.inner:not(.no-notes) .blk:has(.postit) h2{min-height:0}.classic.inner .blk .postit{position:relative;right:auto;margin:0 0 20px auto}
+@media(max-width:900px){.classic.inner .ipic{margin:28px 0 0;min-height:0}.classic.inner .ifacts div+div{border-left:0}}
+/* one framed photograph instead of a row */
+.classic .pics{grid-template-columns:minmax(0,1fr)!important}.classic .pics img{aspect-ratio:2.35/1;padding:12px;border:1px solid var(--gold);height:auto}.classic .pics img:nth-child(n+2){display:none}
+/* more services, set as a list like the rest of the menu */
+.classic .pcards{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,72px)}.classic .pcards img{display:none}.classic .pcards a{padding:24px 0;border-top:1px solid var(--gold)}.classic .pcards h3{margin-top:0}
+.classic.inner .cards:has(>:nth-child(4):last-child)>article{flex-basis:max(230px,calc(50% - 40px))}
+.classic.inner .cards:has(>:nth-child(5):last-child):not(.nums):not(.week)>article{flex:0 1 max(230px,calc(50% - 40px))}.classic.inner .cards:has(>:nth-child(5):last-child){justify-content:center}
+.classic.inner .week{display:block;max-width:860px;margin-inline:auto;text-align:left}.classic.inner .week article{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 24px;padding:22px 0;border-top:1px solid var(--line)}.classic.inner .week .when{grid-row:1/4;margin:4px 0 0;font:400 22px/1.3 var(--display)}.classic.inner .week article>:not(.when){grid-column:2}
+.classic .close{background:#f6f4ee;color:var(--ink);text-align:center;--btn:var(--cobalt);--btn-ink:#fff;--focus:#16275f}.classic .close .act{justify-content:center}
+@media(max-width:640px){.classic .pics img{aspect-ratio:4/3;padding:8px}.classic .pcards{grid-template-columns:minmax(0,1fr)}.classic.inner .week article{display:block}}
+.classic main>.close{padding-block:clamp(56px,7vw,112px)}

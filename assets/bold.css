@@ -33,10 +33,32 @@ body.bold{--head:var(--cobalt);--head-ink:#fff;--accent:var(--chile)}
 .bold .said .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(36px,5vw,72px)}
 .bold .said blockquote p{font-size:clamp(24px,2.2vw,32px);line-height:1.2}
 .said footer{margin-top:16px;font-size:16px;color:var(--soft)}
-.bold .ask{padding-block:0 var(--gap)}
+.bold .ask{padding-block:var(--gap)}
 .bold .request{background:var(--cobalt);color:#fff;padding-block:var(--gap);--f-line:#ffffff80;--f-soft:#d5ddfb;--f-accent:var(--marigold);--f-err:#ffd98a}
 .bold .request .btn{--btn:var(--marigold);--btn-ink:var(--ink)}
 .bold .request input[type=date]{color-scheme:dark}
 .bold .request :focus-visible{outline-color:var(--marigold)}
 @media(min-width:1700px){.bold .chef img{aspect-ratio:2.6/1}}
 @media(max-width:900px){.bold .hero .in,.bold .facts .in,.bold .ask .in,.bold .halves,.bold .chef .in,.bold .said .in{grid-template-columns:minmax(0,1fr)}.bold .halves article>div{max-width:none}.bold .chef img{aspect-ratio:3/2}}
+/* detail pages and extra photographs */
+.bold section.postit{margin:0}
+.bold section>.postit{margin-top:-24px}
+.bold section.pics{padding:0}
+.bold.inner .ihero{background:var(--cobalt);color:#fff;padding-right:0!important;--focus:var(--marigold)}
+.bold.inner .ihero .btn{--btn:var(--marigold);--btn-ink:var(--ink)}
+.bold.inner .ifacts{background:var(--marigold);color:var(--ink);margin-left:calc(-1*var(--pad));padding:0 var(--pad)}
+.bold.inner .ifacts div{padding:22px 24px 26px 0}.bold.inner .ifacts div+div{border-left:1px solid #111b4840;padding-left:24px}
+.bold.inner .cards article{border-top:4px solid var(--cobalt);padding-top:18px}
+.bold.inner .nums b{color:var(--chile)}
+.bold.inner .blk:nth-of-type(even):not(.quote){background:#eef2fd}
+.bold.inner .quote{background:var(--marigold)}
+.bold.inner .week article{border-color:var(--marigold)}
+.bold.inner .request h1{font-size:clamp(42px,5.4vw,82px)}
+@media(max-width:900px){.bold.inner .ihero{padding-right:var(--pad)!important}.bold.inner .ifacts{margin-right:calc(-1*var(--pad))}.bold.inner .ifacts div+div{border:0;padding-left:0}}
+.bold .shelf{--focus:#1d3fae}
+.bold .halves article:first-child>div{padding-left:var(--pad)}.bold .halves article:last-child>div{padding-right:var(--pad)}.bold .halves article>div{max-width:none}
+/* the tile band is Bold's signature above every row of photographs */
+.bold .pics::before{content:"";grid-column:1/-1;height:clamp(40px,4vw,60px);background:var(--tile) center/auto 100%}
+.bold .chef .postit{margin:0 0 26px}
+.bold .close{background:var(--marigold);color:var(--ink);--btn:var(--cobalt);--btn-ink:#fff;--focus:#1d3fae}
+@media(max-width:900px){.bold .halves article>div{padding-inline:var(--edge)!important}}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316275f'/%3E%3Cpath d='M10 9v14M22 11c-1-2-7-3-7 1s7 3 7 7-7 4-8 1' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Funnel+Display:wght@400;500;600;700&family=Gloock&family=Libre+Caslon+Display&family=Marcellus&family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="../assets/base.css">
+<link rel="stylesheet" href="../assets/inner.css">
+<link rel="stylesheet" href="../assets/modern.css">
+<title>Request a quote, a design concept for Chef Iliana Stone</title>
+</head>
+<body class="modern inner">
+<div class="strip"><p>Design concept for Chef Iliana Stone, not her live site</p><nav aria-label="Compare designs"><a href="../modern/request.html">Modern</a><a href="../bold/request.html">Bold</a><a href="../balanced/request.html">Balanced</a><a href="../classic/request.html">Classic</a><a href="../index.html">Proposal</a><button type="button" id="notes">Hide notes</button></nav></div>
+<header class="top"><div class="in"><a class="brand" href="index.html">Chef Iliana Stone</a><nav aria-label="Main"><a href="dinners.html">Private dinners</a><a href="corporate.html">Corporate</a><a href="meal-prep.html">Meal prep</a><a href="menus.html">Menus</a><a href="about.html">About</a><a href="questions.html">Questions</a><a class="lang" href="../es/modern/request.html" lang="es" hreflang="es">Español</a></nav><a class="btn" href="request.html">Send a request</a><details class="menu"><summary>Menu</summary><nav aria-label="Main, small screens"><a href="index.html">Home</a><a href="dinners.html">Private dinners</a><a href="corporate.html">Corporate</a><a href="meal-prep.html">Meal prep</a><a href="menus.html">Menus</a><a href="about.html">About</a><a href="questions.html">Questions</a><a class="lang" href="../es/modern/request.html" lang="es" hreflang="es">Español</a><a href="areas.html">Areas and travel</a><a href="request.html">Send a request</a></nav></details></div></header>
+<main>
+<section class="request" id="request"><aside class="postit"><p>One form, sent straight to you, for dinners, events and the waitlist. Nothing to copy or paste.</p></aside><div class="in"><h1>Request a quote</h1><form id="form" novalidate>
+  <fieldset class="tabs"><legend class="sr">What are you planning?</legend>
+    <label><input type="radio" name="kind" id="k-dinner" value="dinner" checked><span>Private dinner</span></label>
+    <label><input type="radio" name="kind" id="k-corporate" value="corporate"><span>Corporate event</span></label>
+    <label><input type="radio" name="kind" id="k-meal" value="meal"><span>Meal prep waitlist</span></label>
+  </fieldset>
+  <div class="fields">
+    <p data-for="dinner"><label for="occasion">Occasion</label><input type="text" id="occasion" autocomplete="off"></p>
+    <p data-for="corporate"><label for="service">Type of event</label><select id="service"><option value="">Choose one</option><option>Client appreciation dinner</option><option>Luncheon, buffet</option><option>Luncheon, plated</option><option>Entertaining at home</option><option>Office gathering</option></select></p>
+    <p data-for="dinner corporate"><label for="date">Date</label><input type="date" id="date" aria-describedby="n-date"><small class="err" id="e-date" hidden></small><small class="tip" id="n-date" role="status"></small></p>
+    <p data-for="dinner corporate"><label for="guests">Guests</label><input type="number" id="guests" min="1" max="500" inputmode="numeric" aria-describedby="n-guests"><small class="err" id="e-guests" hidden></small><small class="tip" id="n-guests" role="status"></small></p>
+    <p data-for="meal"><label for="home">People at home</label><select id="home"><option value="1">1 person</option><option value="2">2 people</option><option value="3">3 people</option><option value="4" selected>4 people</option><option value="5">5 people</option><option value="6">6 people</option><option value="7">More than 6 people</option></select></p>
+    <p data-for="meal"><label for="day">Best day</label><select id="day"><option>Any day</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></p>
+    <p data-for="meal"><label for="where">Cooked</label><select id="where"><option>In my kitchen</option><option>Off-site, brought to me</option></select></p>
+    <p class="wide"><label for="allergy">Allergies or diets</label><input type="text" id="allergy" autocomplete="off" aria-describedby="h-allergy"><small id="h-allergy">For example, one guest with a severe nut allergy</small></p>
+    <p><label for="name">Name</label><input type="text" id="name" autocomplete="name"><small class="err" id="e-name" hidden>Please add your name</small></p>
+    <p><label for="email">Email</label><input type="email" id="email" autocomplete="email"><small class="err" id="e-email" hidden>Please add a valid email address</small></p>
+    <p><label for="hood">Neighborhood</label><input type="text" id="hood" autocomplete="address-level3"></p>
+    <p class="wide"><label for="note">Anything else you’d like me to know</label><textarea id="note" rows="2"></textarea></p>
+  </div>
+  <button class="btn" type="submit" id="send">Send my request</button>
+</form>
+<aside class="glance" aria-live="polite"><p class="amount" id="amount"></p><p id="amount-note"></p><ul id="tips"></ul></aside>
+<div class="done" id="done" tabindex="-1" hidden><h3 id="done-h"></h3><p>On the finished site, Chef Iliana would have your request now, and you’d have a copy by email.</p><p>This is a design concept, so nothing was sent or saved. <a href="https://www.chefilianastone.com/booking">Contact her on the current site</a></p><p><button type="button" class="plain" id="again">Edit my answers</button></p></div></div></section>
+<section class="blk"><aside class="postit"><p>We could place your Cal.com calendar right here, so clients book the call in the same step.</p></aside><h2>Prefer to talk?</h2><div class="cards"><article><h3>Free consultation</h3><p>15 minutes, for first-time questions.</p><p><a href="https://cal.com/chefilianastone/free-consultation">Choose a time</a></p></article><article><h3>Private dinner planning</h3><p>30 minutes, to plan your menu or event.</p><p><a href="https://cal.com/chefilianastone/private-dinner-planning">Choose a time</a></p></article><article><h3>Call or text</h3><p><a href="tel:+16577750608">(657) 775-0608</a></p></article><article><h3>Email</h3><p><a href="mailto:chefilianastone@outlook.com">chefilianastone@outlook.com</a></p></article></div></section>
+<section class="pics"><img src="../assets/img/cocktail.webp" width="1024" height="1024" alt="A pale cocktail in a cut-glass coupe with dried orange" loading="lazy"><img src="../assets/img/tostada.webp" width="1024" height="1024" alt="A blue corn tostada with avocado, radish and flowers" loading="lazy"><img src="../assets/img/duck.webp" width="1024" height="1024" alt="Dark sauce poured over sliced duck breast" loading="lazy"><img src="../assets/img/octopus.webp" width="1024" height="1024" alt="Charred octopus on green purée with pumpkin seeds" loading="lazy"></section>
+</main>
+<footer class="end"><div class="in">
+  <div><h2>Chef Iliana Stone</h2><p>Houston, Texas<br>Tuesday to Sunday</p></div>
+  <ul><li><a href="dinners.html">Private dinners</a></li><li><a href="corporate.html">Corporate</a></li><li><a href="meal-prep.html">Meal prep</a></li><li><a href="menus.html">Menus</a></li></ul>
+  <ul><li><a href="about.html">About</a></li><li><a href="questions.html">Questions</a></li><li><a href="areas.html">Areas and travel</a></li><li><a href="https://www.chefilianastone.com/news">News</a></li></ul>
+  <ul><li><a href="tel:+16577750608">(657) 775-0608</a></li><li><a href="mailto:chefilianastone@outlook.com">chefilianastone@outlook.com</a></li><li><a href="https://cal.com/chefilianastone/free-consultation">Book a free call</a></li></ul>
+  <ul><li><a href="https://instagram.com/chefilianastone">Instagram</a></li><li><a href="https://facebook.com/chefilianastone">Facebook</a></li><li><a href="https://www.linkedin.com/in/chefilianastone/">LinkedIn</a></li><li><a href="https://g.page/r/CYICuVwbrQ2VEAE/review">Review me on Google</a></li><li><a href="https://www.yelp.com/writeareview/biz/iwCQxnprJiuKm0QkcWs6jQ">Review me on Yelp</a></li></ul>
+  <p class="legal">Design concept, not the official website. Prices, photographs and most of the words come from chefilianastone.com and belong to Chef Iliana Stone.</p>
+</div></footer>
+<script src="../assets/fridge.js"></script><script src="../assets/site.js"></script><script src="../assets/common.js"></script>
+</body>
+</html>
